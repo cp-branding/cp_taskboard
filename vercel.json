@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "taskboard.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/taskboard.html" }
+  ]
+}
